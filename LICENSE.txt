@@ -1,0 +1,12 @@
+ASHI Studio - END USER LICENSE AGREEMENT (placeholder)
+
+Copyright (c) ASHI. All rights reserved.
+
+This is a placeholder license for development builds. Replace this file with
+your final license text before distributing ASHI Studio.
+
+ASHI Studio uses FFmpeg (https://ffmpeg.org), licensed under the LGPL/GPL
+depending on build options. The bundled FFmpeg binaries retain their own
+license; see the FFmpeg project for details. Qt is used under the terms of
+the Qt Company's licenses (LGPLv3 for this build configuration; see
+https://www.qt.io/licensing).

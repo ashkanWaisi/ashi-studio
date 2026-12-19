@@ -1,0 +1,7 @@
+build/
+build-win/
+stage/
+dist/
+third_party/
+*.moc
+*.ashi.bak
